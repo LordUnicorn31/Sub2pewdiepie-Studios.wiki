@@ -62,3 +62,78 @@ The leader of Shadaloo. He wants to rule the Earth and possess the greatest figh
 The order of the first seven opponents depends on which character you are playing. Every three fights you enter a bonus stage, in which you have to destroy some objects to get points. The last four fights, however, always have the same order, being Balrog, Vega, Sagat and Bison. Normal stages can’t be interacted with, and only change when somebody has low health. Their animations become faster and sometimes change. Special stages, however, have destructible objects like a car (Bonus Stage 1), 20 bouncing barrels that fall from left and right (Bonus Stage 2) and a pyramid of 6 oil drums (Bonus Stage 3).
 
 ## Controls
+
+### Movement
+(PLACEHOLDER)
+
+### Combat / Punches
+(PLACEHOLDER)
+
+### Combat / Close attacks
+(PLACEHOLDER)
+
+### Special moves
+
+Each caracter has developed their own special moves. The arrows show the necessary movements on the control pad.
+
+**_Ryu and Ken_**
+
+Fireball		↓, ↘, → + Punch
+
+Dragon Punch		↓, →, ↘ + Punch
+
+Hurricane Kick		↓, ↙, ← + Kick
+
+
+**_Honda_**
+
+Hundred Hand Slap	Punch (repeat)
+
+Sumo Head Butt		← (2 seconds), → + Punch
+
+Sumo Smash		↓ (2 seconds), ↑ + Kick
+
+
+**_Blanka_**
+
+Electricity		Punch (repeat)
+
+Rolling Attack		← (2 seconds), → + Punch
+
+Vertical Rolling Attack	↓ (2 seconds), ↑ + Kick
+
+
+**_Guile_ **
+
+Sonic Boom		← (2 seconds), → + Punch
+
+Flash Kick		↓ (2 seconds), ↑ + Kick
+
+
+**_Chun Li_**
+
+Lightning Kick		Kick (repeat)
+
+Whirlwind Kick		↓ (1 second), ↑ + Kick
+
+Fireball		←, ↙, ↓, ↘, → + Punch
+
+
+**_Zangief_**
+
+Spinning Clothesline	Punch + Another Punch
+
+Turbo SC		Kick + Another Kick
+
+Spinning Piledriver	Direction pad 360 + Punch
+
+
+**_Dhalsim_**
+
+Yoga Fire		↓, ↘, → + Punch
+
+Yoga Flame		←, ↙, ↓, ↘, → + Punch
+
+
+(PLACEHOLDER)
+
