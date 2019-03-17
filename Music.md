@@ -104,3 +104,8 @@ aesthetic. Here you can see all the music audios and the scene where are played:
 * 35- Pause
 
 ![](https://lh5.googleusercontent.com/T208TkaXi2VXs5uTaWgNEyVZVflNdCBb2dDlT2aOcMFd_NIjil0bHu5bl2Q7KhVjCL9uUXRnF1IVqd-tVuWfq8-GEz8XZCzQTNCs62Of)
+
+
+Soundtracks taken from:
+
+https://www.zophar.net/music/nintendo-snes-spc/street-fighter-ii
