@@ -15,5 +15,5 @@ The player must choose in a variety of 8 different playable characters. After ch
 ![](https://cdn.discordapp.com/attachments/547341598720000011/556790577400774656/sf2.png)
 
 ## Index
-[Art](https://github.com/LordUnicorn31/Sub2pewdiepie-Studios/wiki/Art)
-[Game analysis](https://github.com/LordUnicorn31/Sub2pewdiepie-Studios/wiki/Game-analysis)
+### [Art](https://github.com/LordUnicorn31/Sub2pewdiepie-Studios/wiki/Art)
+### [Game analysis](https://github.com/LordUnicorn31/Sub2pewdiepie-Studios/wiki/Game-analysis)
