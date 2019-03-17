@@ -1,6 +1,6 @@
 # User Interface
 
-Workflow of scenes
+## Workflow of scenes
 
 ![](https://lh6.googleusercontent.com/pp68SWhrcNnlyhwk73qN8u7Jt2l_PF-3oQKQoBpaP9N-CrjRTCvprah7U9XMblPqOG1hUIWHlX3GoR7RDLitcXSdk3gxgOxPXBv4cf_GKIESth-hsH-EylqpmJF1VfiU-sl0pJWf)
 
@@ -117,3 +117,5 @@ It returns both players to the Score scene instead of the Continue scene.
 ![](https://lh4.googleusercontent.com/YIDhIIKvfGWJURHfUmBvokCyUehCpslzvZ9B2uMi-zABx8A8nENbEu6hwsIhUvUbL4uuphnOeQERCBehJu40PHeFHtIBsZOM7p86XaoK)
 
 It displays information of the latest wins/loses/draws that performed both players, and the characters used.
+
+Link to the UI spritesheets: https://drive.google.com/open?id=1u_np3aJYu5_YPyWwpiTFVo8MfLY0rVhq
