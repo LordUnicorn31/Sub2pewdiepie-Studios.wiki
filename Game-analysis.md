@@ -15,15 +15,15 @@ HeavyWeight Champ (1976)
 ## Technical profile
 _**Street Fighter2: The world warrior**_ was first released as an arcade game in 1991 by Capcom. Here are the main people who created the game:
 
-*Producer: Yoshiki Okamoto.
+* Producer: Yoshiki Okamoto.
 
-*Designers: Akira Nishitani, Akira Yasuda.
+* Designers: Akira Nishitani, Akira Yasuda.
                 
-*Programmers: Shinichi Ueyama,Seiji Okada, Yoshihiro Matsui, Motohide Eshiro.
+* Programmers: Shinichi Ueyama,Seiji Okada, Yoshihiro Matsui, Motohide Eshiro.
                 
-*Artists: Eri Nakamura, Satoru Yamashita.
+* Artists: Eri Nakamura, Satoru Yamashita.
                 
-*Composers: Yoko Shimomura, Isao Abe.
+* Composers: Yoko Shimomura, Isao Abe.
 
 The game was originally released for Arcade machines in 1991 and just a year later a SNES version was released. After that the game was ported to a lot of different consoles.
 
