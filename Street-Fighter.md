@@ -16,3 +16,4 @@ The player must choose in a variety of 8 different playable characters. After ch
 
 ## Index
 [Art](https://github.com/LordUnicorn31/Sub2pewdiepie-Studios/wiki/Art)
+[Game analysis](https://github.com/LordUnicorn31/Sub2pewdiepie-Studios/wiki/Game-analysis)
