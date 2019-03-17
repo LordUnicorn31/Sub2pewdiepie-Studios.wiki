@@ -1,6 +1,6 @@
 # Sub2PewDiePie studios Project 1: Street Fighter
 
-![](https://i.gyazo.com/thumb/1200/ea9d5a1bd72dd09ef8ea01d9afc7fdd7-png.jpg)
+![](https://media.discordapp.net/attachments/547341598720000011/556945077692530708/Logo.png)
 
 ## Team Photo
 
