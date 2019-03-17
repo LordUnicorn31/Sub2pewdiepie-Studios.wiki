@@ -3,6 +3,9 @@ As its tittle implies, Street Fighter 2 art reproduces "street fights" between t
 
 ## [Start game](https://github.com/LordUnicorn31/Sub2pewdiepie-Studios/tree/master/My%20awesome%20game/wiki/start%20game)
 ## [Levels](https://github.com/LordUnicorn31/Sub2pewdiepie-Studios/tree/master/My%20awesome%20game/wiki/backgrounds)
+## UI  
+[Map menu](https://github.com/LordUnicorn31/Sub2pewdiepie-Studios/tree/master/My%20awesome%20game/wiki/mapa)  
+[Game Interface](https://github.com/LordUnicorn31/Sub2pewdiepie-Studios/tree/master/My%20awesome%20game/wiki/Game%20interface)
 ## Characters
 ### Sprite sheets
 [Ryu](https://github.com/LordUnicorn31/Sub2pewdiepie-Studios/tree/master/My%20awesome%20game/sprites/ryu)  
