@@ -64,75 +64,21 @@ The order of the first seven opponents depends on which character you are playin
 ## Controls
 
 ### Movement
+
 ![](https://i.gyazo.com/c500929bf9dd65954370581b638b2afa.png)
 
 ### Combat / Punches
+
 ![](https://i.gyazo.com/fff1f019b33c71c4382d892dbe2693e4.png)
-![](https://i.gyazo.com/5340d2528a6225fbe60200f727eedf0e.png)
+![](https://i.gyazo.com/a4b02a889c8d25a5ac0adca905546332.png)
 
 ### Combat / Close attacks
+
 ![](https://i.gyazo.com/d50461f14878800061837ae1b9eb01fc.png)
 
 ### Special moves
 
 Each caracter has developed their own special moves. The arrows show the necessary movements on the control pad.
 
-**_Ryu and Ken_**
-
-Fireball		↓, ↘, → + Punch
-
-Dragon Punch		↓, →, ↘ + Punch
-
-Hurricane Kick		↓, ↙, ← + Kick
-
-
-**_Honda_**
-
-Hundred Hand Slap	Punch (repeat)
-
-Sumo Head Butt		← (2 seconds), → + Punch
-
-Sumo Smash		↓ (2 seconds), ↑ + Kick
-
-
-**_Blanka_**
-
-Electricity		Punch (repeat)
-
-Rolling Attack		← (2 seconds), → + Punch
-
-Vertical Rolling Attack	↓ (2 seconds), ↑ + Kick
-
-
-**_Guile_ **
-
-Sonic Boom		← (2 seconds), → + Punch
-
-Flash Kick		↓ (2 seconds), ↑ + Kick
-
-
-**_Chun Li_**
-
-Lightning Kick		Kick (repeat)
-
-Whirlwind Kick		↓ (1 second), ↑ + Kick
-
-Fireball		←, ↙, ↓, ↘, → + Punch
-
-
-**_Zangief_**
-
-Spinning Clothesline	Punch + Another Punch
-
-Turbo SC		Kick + Another Kick
-
-Spinning Piledriver	Direction pad 360 + Punch
-
-
-**_Dhalsim_**
-
-Yoga Fire		↓, ↘, → + Punch
-
-Yoga Flame		←, ↙, ↓, ↘, → + Punch
-
+![](https://i.gyazo.com/109230925e9a9e94f6ec55ead4a0e73a.png)
 
