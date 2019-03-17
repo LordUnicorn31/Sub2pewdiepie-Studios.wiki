@@ -64,14 +64,14 @@ The order of the first seven opponents depends on which character you are playin
 ## Controls
 
 ### Movement
-![](https://drive.google.com/file/d/1GXTzACIuK6dNwcggL2A29AKEpLTcP-m8)
+![](https://i.gyazo.com/c500929bf9dd65954370581b638b2afa.png)
 
 ### Combat / Punches
-![](https://drive.google.com/open?id=1FFHI1LxLpdPq0yHearvxYKOBHG2GDJYB)
-![](https://drive.google.com/open?id=1mLiOlmCGE5DP_k3AeaiDofUM_di7VfiN)
+![](https://i.gyazo.com/fff1f019b33c71c4382d892dbe2693e4.png)
+![](https://i.gyazo.com/5340d2528a6225fbe60200f727eedf0e.png)
 
 ### Combat / Close attacks
-![](https://drive.google.com/open?id=1Gu9yNrUatCtRkoCZyFo4_z456i-LQvbu)
+![](https://i.gyazo.com/d50461f14878800061837ae1b9eb01fc.png)
 
 ### Special moves
 
