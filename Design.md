@@ -136,5 +136,3 @@ Yoga Fire		↓, ↘, → + Punch
 Yoga Flame		←, ↙, ↓, ↘, → + Punch
 
 
-(PLACEHOLDER)
-
