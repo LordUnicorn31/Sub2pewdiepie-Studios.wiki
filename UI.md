@@ -52,4 +52,18 @@ It displays the front sprites of both character that fought in the scene before.
 
 It displays the player's character front sprite with a descending number in front. If the player doesn't press "Start" in the following time, it takes the player's name (3 characters) and returns the player to the Rankings scene. Else, it returns the player to the "Game Start" scene.
 
-**
+**Bonus scene**
+
+It appears between fights. It displays
+* A rock/car to be destroyed by the player
+* The player
+* The missing time on the top
+
+Once the missing time equals zero, the player is returned to the "Game Start" scene
+
+**Ending Scene**
+
+It displays the animation of the player's character. It's a cutscene with a centered video and text at the bottom.
+
+Once finished, it returns the player to the "Main Menu" scene.
+
