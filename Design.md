@@ -67,18 +67,24 @@ The order of the first seven opponents depends on which character you are playin
 
 ![](https://i.gyazo.com/c500929bf9dd65954370581b638b2afa.png)
 
+From "Street Fighter II Manual"
+
 ### Combat / Punches
 
 ![](https://i.gyazo.com/fff1f019b33c71c4382d892dbe2693e4.png)
 ![](https://i.gyazo.com/a4b02a889c8d25a5ac0adca905546332.png)
 
+From "Street Fighter II Manual"
+
 ### Combat / Close attacks
 
 ![](https://i.gyazo.com/d50461f14878800061837ae1b9eb01fc.png)
 
+From "Street Fighter II Manual"
+
 ### Special moves
 
-Each caracter has developed their own special moves. The arrows show the necessary movements on the control pad.
+Each caracter has developed their own special moves, except for Zangief, who didn't have any until another version of the game). The arrows show the necessary movements on the control pad.
 
-![](https://i.gyazo.com/109230925e9a9e94f6ec55ead4a0e73a.png)
+![](https://i.gyazo.com/ab85c3f3e0cdf43f9366a001d82642fb.png)
 
