@@ -78,9 +78,14 @@ From "Street Fighter II Manual"
 
 ### Combat / Close attacks
 
-![](https://i.gyazo.com/d50461f14878800061837ae1b9eb01fc.png)
+Close attacks are special techniques which can only be used when two fighters are right next to each other. These techniques fall into two basic categories: THROWS and HOLDS. 
+THROWS allow you to grab an opponent and toss them across the room. Some fighters can even do throws in mid-air. 
+For Example: 
+It is possible for Ryu to grab Ken and throw him over his shoulder. To do the Shoulder Throw, Ryu must push forward against Ken and then you must push the Hard Punch (Fierce) button on your control pad. 
+HOLDS allow you to grab an opponent and then hit or bite them again and again. 
+For Example: It is possible for Blanka to bite Guile on the head. To do the Head Bite, Blanka must push forward against Guile and then you must push the Hard Punch (Fierce) button on your control pad. 
+Practice with your favorite character to discover which throws or holds he or she has. 
 
-From "Street Fighter II Manual"
 
 ### Special moves
 
